@@ -835,6 +835,18 @@ td.num, th.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
 }
 .doc-zoom img { display: block; transition: filter .18s ease; }
 .doc-zoom:hover img, .doc-zoom:focus-visible img { filter: brightness(1.02); }
+.flyer-intro { text-align: center; max-width: 58ch; margin: 0 auto; }
+.flyer-intro .lead { margin-inline: auto; }
+.flyer-figure {
+  max-width: 440px;
+  margin: 22px auto 0;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 12px;
+}
+.flyer-figure img { width: 100%; height: auto; display: block; border-radius: 10px; }
+.flyer-figure figcaption { font-size: .86rem; color: var(--muted); padding: 12px 4px 2px; line-height: 1.7; }
 .doc-zoom-tag {
   display: inline-block;
   margin-top: 8px;
